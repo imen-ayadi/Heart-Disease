@@ -11,7 +11,7 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## Data Loading
 ```{r}
-df <- read.csv("C:/Users/USER/Documents/BA/Statistics/Data Mining/DM_prject/Heart_Disease_Prediction.csv",sep = ",", dec = ".")
+df <- read.csv("Heart_Disease_Prediction.csv",sep = ",", dec = ".")
 
 ```
 
