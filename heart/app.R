@@ -10,7 +10,7 @@ library(caret)
 library(randomForest)
 
 
-df <- read.csv("C:/Users/USER/Documents/BA/Statistics/Data Mining/DM_prject/Heart_Disease_Prediction.csv",sep = ",", dec = ".")
+df <- read.csv("../Heart_Disease_Prediction.csv",sep = ",", dec = ".")
 
 ui <- fluidPage(
  
